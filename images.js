@@ -82,3 +82,6 @@ const I = {
   v2: "vase-02.jpg",
   v3: "vase-03.jpg"
 };
+Object.keys(I).forEach(k => {
+  I[k] = "https://raw.githubusercontent.com/moracollection/mora/main/" + I[k];
+});
