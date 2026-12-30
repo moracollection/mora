@@ -1,9 +1,9 @@
 
 const I = {
-  // Animal Print Cards
-  a1: "images/cards/animal-print/card-01.jpg",
-a2: "images/cards/animal-print/card-02.jpg",
-a3: "images/cards/animal-print/card-03.jpg",
+  // Animal Print
+  a1: "Animal-01.jpg",
+  a2: "Animal-02.jpg",
+  a3: "Animal-03.jpg",
 
   // Bouquets
   b1: "bouquet-01.jpg",
@@ -33,28 +33,28 @@ a3: "images/cards/animal-print/card-03.jpg",
   f12: "flower-12.jpg",
   f13: "flower-13.jpg",
 
-  // Kids Cards
-k1: "images/cards/kids/card-01.jpg",
-k2: "images/cards/kids/card-02.jpg",
-k3: "images/cards/kids/card-03.jpg",
-k4: "images/cards/kids/card-04.jpg",
-k5: "images/cards/kids/card-05.jpg",
-k6: "images/cards/kids/card-06.jpg",
+  // Kids
+  k1: "card-001.jpg",
+  k2: "card-002.jpg",
+  k3: "card-003.jpg",
+  k4: "card-004.jpg",
+  k5: "card-005.jpg",
+  k6: "card-006.jpg",
 
-  // Textured Cards
-  l1: "card-01.jpg",
-  l2: "card-02.jpg",
-  l3: "card-03.jpg",
-  l4: "card-04.jpg",
-  l5: "card-05.jpg",
+  // Textured
+  l1: "textured-01.jpg",
+  l2: "textured-02.jpg",
+  l3: "textured-03.jpg",
+  l4: "textured-04.jpg",
+  l5: "textured-05.jpg",
 
-  // Occasion Cards
-  m1: "card-01.jpg",
-  m2: "card-02.jpg",
-  m3: "card-03.jpg",
-  m4: "card-04.jpg",
+  // Occasions
+  m1: "Occasions-01.jpg",
+  m2: "Occasions-02.jpg",
+  m3: "Occasions-03.jpg",
+  m4: "Occasions-04.jpg",
 
-  // Signature Cards
+  // Signature
   o1: "card-01.jpg",
   o2: "card-02.jpg",
   o3: "card-03.jpg",
@@ -72,11 +72,11 @@ k6: "images/cards/kids/card-06.jpg",
   o15: "card-15.jpg",
   o16: "card-16.jpg",
 
-  // Ramadan & Eid Cards
-  r1: "card-01.jpg",
-  r2: "card-02.jpg",
-  r3: "card-03.jpg",
-  r4: "card-04.jpg",
+  // Ramadan & Eid
+  r1: "Ramadan-01.jpg",
+  r2: "Ramadan-02.jpg",
+  r3: "Ramadan-03.jpg",
+  r4: "Ramadan-04.jpg",
 
   // Vases
   v1: "vase-01.jpg",
