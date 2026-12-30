@@ -1,9 +1,9 @@
 
 const I = {
   // Animal Print Cards
-  a1: "card-01.jpg",
-  a2: "card-02.jpg",
-  a3: "card-03.jpg",
+  a1: "images/cards/animal-print/card-01.jpg",
+a2: "images/cards/animal-print/card-02.jpg",
+a3: "images/cards/animal-print/card-03.jpg",
 
   // Bouquets
   b1: "bouquet-01.jpg",
@@ -34,12 +34,12 @@ const I = {
   f13: "flower-13.jpg",
 
   // Kids Cards
-  k1: "card-01.jpg",
-  k2: "card-02.jpg",
-  k3: "card-03.jpg",
-  k4: "card-04.jpg",
-  k5: "card-05.jpg",
-  k6: "card-06.jpg",
+k1: "images/cards/kids/card-01.jpg",
+k2: "images/cards/kids/card-02.jpg",
+k3: "images/cards/kids/card-03.jpg",
+k4: "images/cards/kids/card-04.jpg",
+k5: "images/cards/kids/card-05.jpg",
+k6: "images/cards/kids/card-06.jpg",
 
   // Textured Cards
   l1: "card-01.jpg",
